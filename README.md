@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <img src="./assets/logos/logo.svg" alt="Fantasy Travel logo" width="180" />
+  <img src="./assets/logos/logo.svg" alt="Fantasy Travel logo" width="420" />
 
   <h1>✈️ Fantasy Travel</h1>
 
