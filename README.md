@@ -79,6 +79,7 @@ The visual base follows the Modern Web tutorial credited below. I extended it wi
 fantasy-travel/
 ├── index.html
 ├── manifest.webmanifest  # home screen name, colors, and icons
+├── sitemap.xml           # page list for search engines, linked from the root robots.txt
 ├── assets/
 │   ├── icons/            # favicon, home screen icons, UI icons
 │   ├── images/
