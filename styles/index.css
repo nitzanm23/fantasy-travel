@@ -2,7 +2,7 @@
  * Fantasy Travel: main stylesheet.
  *
  * Components in page order, then responsive overrides, then progressive-enhancement
- * fallbacks. Uses the custom properties from tokens.css; class names follow BEM.
+ * fallbacks. Uses the custom properties from tokens.css. Class names follow BEM.
  */
 
 /* ========== UTILITIES ========== */
@@ -46,7 +46,7 @@ body {
   display: none;
 }
 
-/* CSS sets the height; the HTML width/height attributes only reserve space (no layout shift). */
+/* CSS sets the height. The HTML width/height attributes only reserve space (no layout shift). */
 .navbar__logo,
 .navbar__mobile-logo {
   width: auto;

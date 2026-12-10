@@ -86,7 +86,7 @@ html.is-loading body {
 
   /*
    * reset.css shortens every animation to 0.01ms for reduced motion, which would fire
-   * the failsafes instantly. Restore their 4-second timing; they are timers, not motion.
+   * the failsafes instantly. Restore their 4-second timing. They are timers, not motion.
    */
   html.is-loading .page-loader,
   html.is-loading .site-header,

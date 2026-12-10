@@ -15,7 +15,7 @@
   // A fixed timer, not the `load` event, so slow images cannot extend the intro.
   window.setTimeout(() => {
     root.classList.remove("is-loading");
-    // Content was hidden while AOS measured positions; recalculate now that it is visible.
+    // Content was hidden while AOS measured positions. Recalculate now that it is visible.
     window.AOS?.refreshHard?.();
   }, LOADER_DURATION_MS);
 })();

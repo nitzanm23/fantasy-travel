@@ -56,7 +56,7 @@ The visual base follows the Modern Web tutorial credited below. I extended it wi
 - **No broken frames in the slideshow:** The next image is decoded (`img.decode()`) before the wipe starts. A generation counter cancels in-flight transitions when the user pauses, so a stale timer can never swap the image.
 - **Progressive enhancement:** JavaScript-dependent styles apply only once a script has added its class (`has-js`, `is-loading`, `aos-enabled`). With scripts disabled, the menu renders as a plain link row and all content is visible.
 - **Motion preferences:** `prefers-reduced-motion` stops the slideshow and AOS. The loader's CSS failsafe timers are exempt, because they are timers rather than motion.
-- **Design tokens:** Colors, spacing, motion, and z-index layers live in `tokens.css` as custom properties; components use BEM naming.
+- **Design tokens:** Colors, spacing, motion, and z-index layers live in `tokens.css` as custom properties. Components use BEM naming.
 - **Right-sized images:** Every destination and gallery photo also ships as a 640px version, and `srcset`/`sizes` let the browser pick it whenever a card is small (desktop grids, most phones). With the photos re-encoded and a lighter favicon, Lighthouse's mobile test now loads 1.4 MB instead of 3.4 MB.
 - **No third-party requests:** AOS and fonts are self-hosted, and the five icons ship as an inline SVG sprite instead of a full icon font.
 
@@ -121,7 +121,7 @@ Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): `html-val
 
 ### Testing
 
-Checked in Chrome at five widths (360–1440px), including keyboard-only navigation, reduced motion, and JavaScript disabled. Results: no console errors, 0 axe-core violations, and a Lighthouse Accessibility score of 100.
+Checked in Chrome at five widths (360-1440px), including keyboard-only navigation, reduced motion, and JavaScript disabled. Results: no console errors, 0 axe-core violations, and a Lighthouse Accessibility score of 100.
 
 ---
 
@@ -148,7 +148,7 @@ Checked in Chrome at five widths (360–1440px), including keyboard-only navigat
 
 ## 🔭 Possible Improvements
 
-- Use landscape-cropped hero images; the current portrait photos are cropped on wide screens.
+- Use landscape-cropped hero images. The current portrait photos are cropped on wide screens.
 - Test on Safari/iOS and Firefox, and with a screen reader.
 
 ---
@@ -156,7 +156,7 @@ Checked in Chrome at five widths (360–1440px), including keyboard-only navigat
 ## 🙏 Credits & License
 
 - **Tutorial:** [Responsive Travel website using HTML, CSS and Javascript](https://dev.to/themodernweb/responsive-website-using-css-and-js-full-of-animations-3ico) by Modern Web, with starter files from [kunaal438/travel-one-page-website](https://github.com/kunaal438/travel-one-page-website).
-- **Photos:** From the tutorial's starter files; their original sources are not documented there.
+- **Photos:** From the tutorial's starter files. Their original sources are not documented there.
 - **Libraries & fonts:** AOS (MIT), Font Awesome Free icons (CC BY 4.0), Poppins (OFL 1.1), and Roboto Slab (Apache 2.0). License files are in `vendor/`.
 - **License:** My own code is released under the [MIT License](LICENSE). Third-party assets above keep their own terms.
 
